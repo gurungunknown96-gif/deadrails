@@ -1,5 +1,5 @@
 local VALID_KEY = "yeasdagdbwo127sbj"
-local DISCORD_LINK = "https://link-hub.net/10507362/nuRYtFWOulYx"
+local DISCORD_LINK = "https://work.ink/2PNB/rovo-hub-dead-rails-key"
 
 local function copyToClipboard(t)
     if typeof(setclipboard) == "function" then pcall(setclipboard, t); return true end
